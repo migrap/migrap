@@ -1,0 +1,66 @@
+{
+  "totalContributions": 5946,
+  "activeDays": 314,
+  "totalDays": 371,
+  "activePct": 85,
+  "longestStreak": 21,
+  "currentStreak": 6,
+  "weeklyAvg": 112,
+  "weeklyTotals": [
+    94,
+    112,
+    224,
+    163,
+    155,
+    180,
+    250,
+    161,
+    311,
+    131,
+    146,
+    219,
+    217,
+    252,
+    229,
+    245,
+    232,
+    179,
+    142,
+    157,
+    158,
+    137,
+    128,
+    73,
+    60,
+    77
+  ],
+  "hasPrivateContributions": true,
+  "languages": [
+    {
+      "name": "PHP",
+      "color": "#4F5D95",
+      "pct": 30.4
+    },
+    {
+      "name": "Elixir",
+      "color": "#6e4a7e",
+      "pct": 28
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "pct": 23.3
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "pct": 12.3
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "pct": 6.1
+    }
+  ],
+  "updatedAt": "2026-11-29T03:00:14.566Z"
+}

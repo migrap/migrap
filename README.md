@@ -1,22 +1,25 @@
-### Hi there 👋
+### Michael Park
 
-<!--
-**migrap/migrap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hands-on **CTO & systems architect** based in Henderson, NV. I lead technical strategy and architecture while staying close to the code — designing and shipping production platforms, developer tooling, and multi-tenant SaaS systems end to end.
 
-Here are some ideas to get you started:
+Most of my day-to-day work lives in private production repositories, which is why my public repo list stays quiet while my contribution graph stays busy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
 
+### Core Stack
 
-## Stats
-<a href="https://github.com/migrap">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=migrap&show_icons=true&line_height=27&count_private=true&title_color=8957e5&text_color=c9cacc&icon_color=8957e5&bg_color=1d1f21" alt="Migrap's GitHub Stats" />
-</a>
+| Area | Technologies |
+| --- | --- |
+| **Backend & Systems** | Elixir, Phoenix, LiveView, Ash Framework, PHP, Laravel |
+| **Frontend & Apps** | TypeScript, JavaScript, React / Next.js, Inertia, Hono, Electron |
+| **Architecture & Data** | PostgreSQL, Multi-Tenant SaaS, Distributed Systems, APIs & Integrations |
+
+---
+
+### Activity & Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img alt="Michael Park Engineering Activity and Stack" src="./assets/stats-dark.svg" width="100%" />
+</picture>
