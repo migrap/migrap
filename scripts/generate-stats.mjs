@@ -120,7 +120,16 @@ async function fetchContributions() {
 
   const activeDays = days.filter((d) => d.contributionCount > 0).length;
   const totalContributions = cal.totalContributions;
-  const weeklyTotals = weeks
+  let completedWeeks = weeks;
+  const lastWeek = weeks[weeks.length - 1];
+  if (
+    lastWeek &&
+    lastWeek.contributionDays.length === 1 &&
+    lastWeek.contributionDays[0].contributionCount === 0
+  ) {
+    completedWeeks = weeks.slice(0, -1);
+  }
+  const weeklyTotals = completedWeeks
     .slice(-26)
     .map((w) => w.contributionDays.reduce((sum, d) => sum + d.contributionCount, 0));
 
@@ -131,7 +140,7 @@ async function fetchContributions() {
     activePct: Math.round((activeDays / Math.max(days.length, 1)) * 100),
     longestStreak,
     currentStreak,
-    weeklyAvg: Math.round(totalContributions / Math.max(weeks.length, 1)),
+    weeklyAvg: Math.round(totalContributions / Math.max(completedWeeks.length, 1)),
     weeklyTotals,
     hasPrivateContributions:
       data.user.contributionsCollection.restrictedContributionsCount > 0,
@@ -432,7 +441,7 @@ async function main() {
   const stats = {
     ...contributions,
     languages,
-    updatedAt: new Date().toISOString(),
+    updatedAt: new Date().toISOString().slice(0, 10),
   };
 
   await writeFile(CACHE_PATH, JSON.stringify(stats, null, 2) + "\n", "utf8");

@@ -1,14 +1,15 @@
 {
   "totalContributions": 5947,
-  "activeDays": 311,
-  "totalDays": 365,
+  "activeDays": 314,
+  "totalDays": 371,
   "activePct": 85,
   "longestStreak": 21,
-  "currentStreak": 12,
+  "currentStreak": 6,
   "weeklyAvg": 112,
   "weeklyTotals": [
-    111,
-    225,
+    94,
+    112,
+    224,
     163,
     155,
     180,
@@ -23,16 +24,15 @@
     229,
     245,
     232,
-    178,
-    143,
+    179,
+    142,
     157,
     158,
     137,
-    126,
-    75,
-    59,
-    79,
-    0
+    128,
+    73,
+    60,
+    78
   ],
   "hasPrivateContributions": true,
   "languages": [
@@ -49,18 +49,18 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 23.3
+      "pct": 23.2
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 12.3
+      "pct": 12.4
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 6.1
+      "pct": 6
     }
   ],
-  "updatedAt": "2026-11-29T03:01:06.915Z"
+  "updatedAt": "2026-11-29"
 }

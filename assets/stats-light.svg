@@ -26,13 +26,13 @@
       </g>
       <g transform="translate(218, 74)">
         <text x="0" y="0" font-size="11.5" font-weight="500" fill="#656d76">Active Days</text>
-        <text x="0" y="25" font-size="22" font-weight="700" fill="#1f2328" letter-spacing="-0.3">311 days</text>
+        <text x="0" y="25" font-size="22" font-weight="700" fill="#1f2328" letter-spacing="-0.3">314 days</text>
         <text x="0" y="42" font-size="11" fill="#656d76">85% of the year</text>
       </g>
       <g transform="translate(26, 140)">
         <text x="0" y="0" font-size="11.5" font-weight="500" fill="#656d76">Longest Streak</text>
         <text x="0" y="25" font-size="22" font-weight="700" fill="#1f2328" letter-spacing="-0.3">21 days</text>
-        <text x="0" y="42" font-size="11" fill="#656d76">12d current</text>
+        <text x="0" y="42" font-size="11" fill="#656d76">6d current</text>
       </g>
       <g transform="translate(218, 140)">
         <text x="0" y="0" font-size="11.5" font-weight="500" fill="#656d76">Weekly Pace</text>
@@ -47,32 +47,32 @@
   <text x="430" y="74" font-size="11.5" font-weight="500" fill="#656d76">Weekly Activity (Last 26 Weeks)</text>
   <text x="774" y="74" text-anchor="end" font-size="11" fill="#656d76">Peak 311 / wk</text>
   <g>
-      <rect x="430" y="141" width="9.87" height="27" rx="2.5" fill="#8250df" fill-opacity="0.65" />
-      <rect x="443.37" y="113" width="9.87" height="55" rx="2.5" fill="#8250df" fill-opacity="0.85" />
-      <rect x="456.73" y="128" width="9.87" height="40" rx="2.5" fill="#8250df" fill-opacity="0.74" />
-      <rect x="470.1" y="130" width="9.87" height="38" rx="2.5" fill="#8250df" fill-opacity="0.72" />
-      <rect x="483.46" y="124" width="9.87" height="44" rx="2.5" fill="#8250df" fill-opacity="0.77" />
-      <rect x="496.83" y="107" width="9.87" height="61" rx="2.5" fill="#8250df" fill-opacity="0.89" />
-      <rect x="510.19" y="129" width="9.87" height="39" rx="2.5" fill="#8250df" fill-opacity="0.73" />
-      <rect x="523.56" y="92" width="9.87" height="76" rx="2.5" fill="#8250df" fill-opacity="1" />
-      <rect x="536.92" y="136" width="9.87" height="32" rx="2.5" fill="#8250df" fill-opacity="0.68" />
-      <rect x="550.29" y="132" width="9.87" height="36" rx="2.5" fill="#8250df" fill-opacity="0.71" />
-      <rect x="563.65" y="114" width="9.87" height="54" rx="2.5" fill="#8250df" fill-opacity="0.84" />
-      <rect x="577.02" y="115" width="9.87" height="53" rx="2.5" fill="#8250df" fill-opacity="0.83" />
-      <rect x="590.38" y="106" width="9.87" height="62" rx="2.5" fill="#8250df" fill-opacity="0.9" />
-      <rect x="603.75" y="112" width="9.87" height="56" rx="2.5" fill="#8250df" fill-opacity="0.85" />
-      <rect x="617.12" y="108" width="9.87" height="60" rx="2.5" fill="#8250df" fill-opacity="0.88" />
-      <rect x="630.48" y="111" width="9.87" height="57" rx="2.5" fill="#8250df" fill-opacity="0.86" />
-      <rect x="643.85" y="125" width="9.87" height="43" rx="2.5" fill="#8250df" fill-opacity="0.76" />
-      <rect x="657.21" y="133" width="9.87" height="35" rx="2.5" fill="#8250df" fill-opacity="0.7" />
-      <rect x="670.58" y="130" width="9.87" height="38" rx="2.5" fill="#8250df" fill-opacity="0.73" />
-      <rect x="683.94" y="129" width="9.87" height="39" rx="2.5" fill="#8250df" fill-opacity="0.73" />
-      <rect x="697.31" y="135" width="9.87" height="33" rx="2.5" fill="#8250df" fill-opacity="0.69" />
-      <rect x="710.67" y="137" width="9.87" height="31" rx="2.5" fill="#8250df" fill-opacity="0.67" />
-      <rect x="724.04" y="150" width="9.87" height="18" rx="2.5" fill="#6e40c9" fill-opacity="0.58" />
-      <rect x="737.4" y="154" width="9.87" height="14" rx="2.5" fill="#6e40c9" fill-opacity="0.55" />
-      <rect x="750.77" y="149" width="9.87" height="19" rx="2.5" fill="#6e40c9" fill-opacity="0.59" />
-      <rect x="764.13" y="165" width="9.87" height="3" rx="2.5" fill="#eaeef2" fill-opacity="1" />
+      <rect x="430" y="145" width="9.87" height="23" rx="2.5" fill="#8250df" fill-opacity="0.62" />
+      <rect x="443.37" y="141" width="9.87" height="27" rx="2.5" fill="#8250df" fill-opacity="0.65" />
+      <rect x="456.73" y="113" width="9.87" height="55" rx="2.5" fill="#8250df" fill-opacity="0.85" />
+      <rect x="470.1" y="128" width="9.87" height="40" rx="2.5" fill="#8250df" fill-opacity="0.74" />
+      <rect x="483.46" y="130" width="9.87" height="38" rx="2.5" fill="#8250df" fill-opacity="0.72" />
+      <rect x="496.83" y="124" width="9.87" height="44" rx="2.5" fill="#8250df" fill-opacity="0.77" />
+      <rect x="510.19" y="107" width="9.87" height="61" rx="2.5" fill="#8250df" fill-opacity="0.89" />
+      <rect x="523.56" y="129" width="9.87" height="39" rx="2.5" fill="#8250df" fill-opacity="0.73" />
+      <rect x="536.92" y="92" width="9.87" height="76" rx="2.5" fill="#8250df" fill-opacity="1" />
+      <rect x="550.29" y="136" width="9.87" height="32" rx="2.5" fill="#8250df" fill-opacity="0.68" />
+      <rect x="563.65" y="132" width="9.87" height="36" rx="2.5" fill="#8250df" fill-opacity="0.71" />
+      <rect x="577.02" y="114" width="9.87" height="54" rx="2.5" fill="#8250df" fill-opacity="0.84" />
+      <rect x="590.38" y="115" width="9.87" height="53" rx="2.5" fill="#8250df" fill-opacity="0.83" />
+      <rect x="603.75" y="106" width="9.87" height="62" rx="2.5" fill="#8250df" fill-opacity="0.9" />
+      <rect x="617.12" y="112" width="9.87" height="56" rx="2.5" fill="#8250df" fill-opacity="0.85" />
+      <rect x="630.48" y="108" width="9.87" height="60" rx="2.5" fill="#8250df" fill-opacity="0.88" />
+      <rect x="643.85" y="111" width="9.87" height="57" rx="2.5" fill="#8250df" fill-opacity="0.86" />
+      <rect x="657.21" y="124" width="9.87" height="44" rx="2.5" fill="#8250df" fill-opacity="0.77" />
+      <rect x="670.58" y="133" width="9.87" height="35" rx="2.5" fill="#8250df" fill-opacity="0.7" />
+      <rect x="683.94" y="130" width="9.87" height="38" rx="2.5" fill="#8250df" fill-opacity="0.73" />
+      <rect x="697.31" y="129" width="9.87" height="39" rx="2.5" fill="#8250df" fill-opacity="0.73" />
+      <rect x="710.67" y="135" width="9.87" height="33" rx="2.5" fill="#8250df" fill-opacity="0.69" />
+      <rect x="724.04" y="137" width="9.87" height="31" rx="2.5" fill="#6e40c9" fill-opacity="0.68" />
+      <rect x="737.4" y="150" width="9.87" height="18" rx="2.5" fill="#6e40c9" fill-opacity="0.58" />
+      <rect x="750.77" y="153" width="9.87" height="15" rx="2.5" fill="#6e40c9" fill-opacity="0.56" />
+      <rect x="764.13" y="149" width="9.87" height="19" rx="2.5" fill="#6e40c9" fill-opacity="0.59" />
   </g>
   <text x="430" y="184" font-size="10.5" fill="#656d76">26 weeks ago</text>
   <text x="774" y="184" text-anchor="end" font-size="10.5" fill="#656d76">This week</text>
@@ -85,9 +85,9 @@
   <g clip-path="url(#lang-bar-clip)">
     <rect x="26.00" y="230" width="227.39" height="10" fill="#4F5D95" />
     <rect x="253.39" y="230" width="209.44" height="10" fill="#6e4a7e" />
-    <rect x="462.83" y="230" width="174.28" height="10" fill="#3178c6" />
-    <rect x="637.11" y="230" width="92.00" height="10" fill="#f1e05a" />
-    <rect x="729.11" y="230" width="44.89" height="10" fill="#3572A5" />
+    <rect x="462.83" y="230" width="173.54" height="10" fill="#3178c6" />
+    <rect x="636.37" y="230" width="92.75" height="10" fill="#f1e05a" />
+    <rect x="729.12" y="230" width="44.88" height="10" fill="#3572A5" />
   </g>
   
       <g transform="translate(26, 262)">
@@ -103,16 +103,16 @@
       <g transform="translate(325, 262)">
         <circle cx="5" cy="-4" r="4.5" fill="#3178c6" />
         <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">TypeScript</text>
-        <text x="16" y="16" font-size="11.5" fill="#656d76">23.3%</text>
+        <text x="16" y="16" font-size="11.5" fill="#656d76">23.2%</text>
       </g>
       <g transform="translate(475, 262)">
         <circle cx="5" cy="-4" r="4.5" fill="#f1e05a" />
         <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">JavaScript</text>
-        <text x="16" y="16" font-size="11.5" fill="#656d76">12.3%</text>
+        <text x="16" y="16" font-size="11.5" fill="#656d76">12.4%</text>
       </g>
       <g transform="translate(624, 262)">
         <circle cx="5" cy="-4" r="4.5" fill="#3572A5" />
         <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">Python</text>
-        <text x="16" y="16" font-size="11.5" fill="#656d76">6.1%</text>
+        <text x="16" y="16" font-size="11.5" fill="#656d76">6.0%</text>
       </g>
 </svg>
