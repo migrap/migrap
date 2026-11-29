@@ -157,7 +157,7 @@ async function fetchRecentLanguages() {
       viewer {
         repositories(
           first: 100
-          ownerAffiliations: [OWNER]
+          ownerAffiliations: [OWNER, ORGANIZATION_MEMBER]
           isFork: false
           orderBy: { field: PUSHED_AT, direction: DESC }
         ) {
@@ -430,11 +430,11 @@ async function main() {
 
   if (!languages) {
     languages = cache?.languages || [
-      { name: "PHP", color: "#4F5D95", pct: 30.4 },
-      { name: "Elixir", color: "#6e4a7e", pct: 28.0 },
-      { name: "TypeScript", color: "#3178c6", pct: 23.3 },
-      { name: "JavaScript", color: "#f1e05a", pct: 12.3 },
-      { name: "Python", color: "#3572A5", pct: 6.0 },
+      { name: "TypeScript", color: "#3178c6", pct: 49.0 },
+      { name: "PHP", color: "#4F5D95", pct: 26.9 },
+      { name: "Elixir", color: "#6e4a7e", pct: 14.1 },
+      { name: "JavaScript", color: "#f1e05a", pct: 7.0 },
+      { name: "Python", color: "#3572A5", pct: 3.0 },
     ];
   }
 

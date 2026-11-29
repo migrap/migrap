@@ -21,7 +21,7 @@
   
       <g transform="translate(26, 74)">
         <text x="0" y="0" font-size="11.5" font-weight="500" fill="#656d76">Contributions</text>
-        <text x="0" y="25" font-size="22" font-weight="700" fill="#1f2328" letter-spacing="-0.3">5,947</text>
+        <text x="0" y="25" font-size="22" font-weight="700" fill="#1f2328" letter-spacing="-0.3">5,949</text>
         <text x="0" y="42" font-size="11" fill="#656d76">Last 12 months</text>
       </g>
       <g transform="translate(218, 74)">
@@ -72,7 +72,7 @@
       <rect x="724.04" y="137" width="9.87" height="31" rx="2.5" fill="#6e40c9" fill-opacity="0.68" />
       <rect x="737.4" y="150" width="9.87" height="18" rx="2.5" fill="#6e40c9" fill-opacity="0.58" />
       <rect x="750.77" y="153" width="9.87" height="15" rx="2.5" fill="#6e40c9" fill-opacity="0.56" />
-      <rect x="764.13" y="149" width="9.87" height="19" rx="2.5" fill="#6e40c9" fill-opacity="0.59" />
+      <rect x="764.13" y="148" width="9.87" height="20" rx="2.5" fill="#6e40c9" fill-opacity="0.59" />
   </g>
   <text x="430" y="184" font-size="10.5" fill="#656d76">26 weeks ago</text>
   <text x="774" y="184" text-anchor="end" font-size="10.5" fill="#656d76">This week</text>
@@ -83,36 +83,36 @@
   <!-- Language Breakdown -->
   <text x="26" y="221" font-size="11.5" font-weight="500" fill="#656d76">Top Languages (Active Repositories · Last 12 Months)</text>
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="26.00" y="230" width="227.39" height="10" fill="#4F5D95" />
-    <rect x="253.39" y="230" width="209.44" height="10" fill="#6e4a7e" />
-    <rect x="462.83" y="230" width="173.54" height="10" fill="#3178c6" />
-    <rect x="636.37" y="230" width="92.75" height="10" fill="#f1e05a" />
-    <rect x="729.12" y="230" width="44.88" height="10" fill="#3572A5" />
+    <rect x="26.00" y="230" width="366.52" height="10" fill="#3178c6" />
+    <rect x="392.52" y="230" width="201.21" height="10" fill="#4F5D95" />
+    <rect x="593.73" y="230" width="105.47" height="10" fill="#6e4a7e" />
+    <rect x="699.20" y="230" width="52.36" height="10" fill="#f1e05a" />
+    <rect x="751.56" y="230" width="22.44" height="10" fill="#3572A5" />
   </g>
   
       <g transform="translate(26, 262)">
-        <circle cx="5" cy="-4" r="4.5" fill="#4F5D95" />
-        <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">PHP</text>
-        <text x="16" y="16" font-size="11.5" fill="#656d76">30.4%</text>
-      </g>
-      <g transform="translate(176, 262)">
-        <circle cx="5" cy="-4" r="4.5" fill="#6e4a7e" />
-        <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">Elixir</text>
-        <text x="16" y="16" font-size="11.5" fill="#656d76">28.0%</text>
-      </g>
-      <g transform="translate(325, 262)">
         <circle cx="5" cy="-4" r="4.5" fill="#3178c6" />
         <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">TypeScript</text>
-        <text x="16" y="16" font-size="11.5" fill="#656d76">23.2%</text>
+        <text x="16" y="16" font-size="11.5" fill="#656d76">49.0%</text>
+      </g>
+      <g transform="translate(176, 262)">
+        <circle cx="5" cy="-4" r="4.5" fill="#4F5D95" />
+        <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">PHP</text>
+        <text x="16" y="16" font-size="11.5" fill="#656d76">26.9%</text>
+      </g>
+      <g transform="translate(325, 262)">
+        <circle cx="5" cy="-4" r="4.5" fill="#6e4a7e" />
+        <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">Elixir</text>
+        <text x="16" y="16" font-size="11.5" fill="#656d76">14.1%</text>
       </g>
       <g transform="translate(475, 262)">
         <circle cx="5" cy="-4" r="4.5" fill="#f1e05a" />
         <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">JavaScript</text>
-        <text x="16" y="16" font-size="11.5" fill="#656d76">12.4%</text>
+        <text x="16" y="16" font-size="11.5" fill="#656d76">7.0%</text>
       </g>
       <g transform="translate(624, 262)">
         <circle cx="5" cy="-4" r="4.5" fill="#3572A5" />
         <text x="16" y="0" font-size="12.5" font-weight="600" fill="#1f2328">Python</text>
-        <text x="16" y="16" font-size="11.5" fill="#656d76">6.0%</text>
+        <text x="16" y="16" font-size="11.5" fill="#656d76">3.0%</text>
       </g>
 </svg>

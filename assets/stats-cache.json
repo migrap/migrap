@@ -1,5 +1,5 @@
 {
-  "totalContributions": 5947,
+  "totalContributions": 5949,
   "activeDays": 314,
   "totalDays": 371,
   "activePct": 85,
@@ -32,34 +32,34 @@
     128,
     73,
     60,
-    78
+    80
   ],
   "hasPrivateContributions": true,
   "languages": [
     {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "pct": 49
+    },
+    {
       "name": "PHP",
       "color": "#4F5D95",
-      "pct": 30.4
+      "pct": 26.9
     },
     {
       "name": "Elixir",
       "color": "#6e4a7e",
-      "pct": 28
-    },
-    {
-      "name": "TypeScript",
-      "color": "#3178c6",
-      "pct": 23.2
+      "pct": 14.1
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 12.4
+      "pct": 7
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 6
+      "pct": 3
     }
   ],
   "updatedAt": "2026-11-29"
