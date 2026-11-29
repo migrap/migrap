@@ -1,15 +1,14 @@
 {
-  "totalContributions": 5946,
-  "activeDays": 314,
-  "totalDays": 371,
+  "totalContributions": 5947,
+  "activeDays": 311,
+  "totalDays": 365,
   "activePct": 85,
   "longestStreak": 21,
-  "currentStreak": 6,
+  "currentStreak": 12,
   "weeklyAvg": 112,
   "weeklyTotals": [
-    94,
-    112,
-    224,
+    111,
+    225,
     163,
     155,
     180,
@@ -24,15 +23,16 @@
     229,
     245,
     232,
-    179,
-    142,
+    178,
+    143,
     157,
     158,
     137,
-    128,
-    73,
-    60,
-    77
+    126,
+    75,
+    59,
+    79,
+    0
   ],
   "hasPrivateContributions": true,
   "languages": [
@@ -62,5 +62,5 @@
       "pct": 6.1
     }
   ],
-  "updatedAt": "2026-11-29T03:00:14.566Z"
+  "updatedAt": "2026-11-29T03:01:06.915Z"
 }
