@@ -1,11 +1,11 @@
 {
-  "totalContributions": 5926,
+  "totalContributions": 5966,
   "activeDays": 313,
-  "totalDays": 366,
-  "activePct": 86,
+  "totalDays": 367,
+  "activePct": 85,
   "longestStreak": 21,
   "currentStreak": 14,
-  "weeklyAvg": 112,
+  "weeklyAvg": 113,
   "weeklyTotals": [
     111,
     225,
@@ -32,7 +32,7 @@
     75,
     59,
     84,
-    8
+    48
   ],
   "hasPrivateContributions": true,
   "languages": [
@@ -62,5 +62,5 @@
       "pct": 3
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-01"
 }
